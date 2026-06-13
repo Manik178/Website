@@ -1,0 +1,98 @@
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 600px;
+  background: var(--glass-bg);
+  border-radius: 12px;
+  padding: 40px;
+  position: relative;
+  text-align: center;
+  color: var(--text-primary);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: var(--text-primary);
+}
+
+.modal-header h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--netflix-red);
+}
+
+.modal-header p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.mood-selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.mood-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--text-secondary);
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.mood-btn:hover {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+.mood-btn.active {
+  background: var(--netflix-red);
+  border-color: var(--netflix-red);
+  color: white;
+}
+
+.question-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+  border: 1px solid var(--glass-border);
+  padding: 40px 20px;
+  border-radius: 8px;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.question-card h3 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.5;
+  font-family: 'Outfit', serif;
+}

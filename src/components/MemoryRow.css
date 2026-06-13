@@ -1,0 +1,106 @@
+.row {
+  margin-top: 20px;
+  color: white;
+  padding-left: 4%;
+  position: relative;
+}
+
+.row-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.row-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  width: 40px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  z-index: 20;
+  opacity: 0;
+  transition: opacity 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+}
+
+.row-container:hover .slider-btn {
+  opacity: 1;
+}
+
+.slider-btn.left {
+  left: 0;
+}
+
+.slider-btn.right {
+  right: 0;
+}
+
+.slider-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.row-posters {
+  display: flex;
+  overflow-y: hidden;
+  overflow-x: scroll;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+  gap: 15px;
+}
+
+.row-poster-container {
+  position: relative;
+  min-width: 280px;
+  height: 157px; /* 16:9 aspect ratio */
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.row-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.poster-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  border: none;
+}
+
+.row-poster-container:hover .poster-overlay {
+  transform: translateY(0);
+}
+
+.poster-overlay p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+@media (max-width: 768px) {
+  .row-poster-container {
+    min-width: 200px;
+    height: 112px;
+  }
+}

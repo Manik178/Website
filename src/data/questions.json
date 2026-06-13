@@ -1,0 +1,47 @@
+[
+  {
+    "mood": "Romantic",
+    "questions": [
+      "What is your favorite memory of us being romantic?",
+      "When did you first realize you had feelings for me?",
+      "What is something small I do that makes you feel loved?",
+      "If we could go on any date right now, where would it be?"
+    ]
+  },
+  {
+    "mood": "Deep",
+    "questions": [
+      "What is a dream you have that you haven't told many people about?",
+      "How do you think we have grown together since we first met?",
+      "What does 'home' feel like to you?",
+      "What is the most important lesson our relationship has taught you?"
+    ]
+  },
+  {
+    "mood": "Funny",
+    "questions": [
+      "What is the most embarrassing thing we've done together?",
+      "If I were an animal based on my personality, what would I be?",
+      "What is a silly habit of mine that you secretly love?",
+      "Which movie character reminds you the most of me?"
+    ]
+  },
+  {
+    "mood": "Reminiscing",
+    "questions": [
+      "What is your favorite memory from when we were just best friends?",
+      "Do you remember the first thing you thought when we met?",
+      "What was the exact moment you knew we were more than friends?",
+      "Which of our early trips or hangouts do you miss the most?"
+    ]
+  },
+  {
+    "mood": "Apologetic",
+    "questions": [
+      "What can I do right now to make you smile again?",
+      "How can I be a better listener for you in the future?",
+      "What is something I can do to make you feel more understood?",
+      "Will you forgive me and let me make it up to you?"
+    ]
+  }
+]

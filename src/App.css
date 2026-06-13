@@ -1,0 +1,51 @@
+.app {
+  position: relative;
+}
+
+.main-content {
+  margin-top: -100px;
+  position: relative;
+  z-index: 10;
+  padding-bottom: 100px;
+}
+
+.fab-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  gap: 15px;
+  z-index: 900;
+}
+
+.fab {
+  background-color: var(--netflix-red);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.4);
+  border: none;
+  cursor: pointer;
+}
+
+.fab:hover {
+  background-color: var(--netflix-red-hover);
+}
+
+@media (max-width: 768px) {
+  .fab-container {
+    bottom: 20px;
+    right: 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .fab {
+    padding: 12px 20px;
+    font-size: 1rem;
+  }
+}
